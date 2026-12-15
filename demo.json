@@ -1,0 +1,34 @@
+{
+  "po": "PO-DEMO",
+  "ordered": {
+    "BINDER-CLIP": 100,
+    "LABEL-PACK": 20
+  },
+  "receipts": [
+    {
+      "id": "dock-1",
+      "sku": "BINDER-CLIP",
+      "quantity": 60
+    },
+    {
+      "id": "dock-1",
+      "sku": "BINDER-CLIP",
+      "quantity": 60
+    },
+    {
+      "id": "dock-2",
+      "sku": "BINDER-CLIP",
+      "quantity": 30
+    },
+    {
+      "id": "dock-3",
+      "sku": "LABEL-PACK",
+      "quantity": 20
+    },
+    {
+      "id": "dock-4",
+      "sku": "TAPE-ROLL",
+      "quantity": 5
+    }
+  ]
+}
